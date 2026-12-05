@@ -9,7 +9,7 @@
 [![Curated](https://img.shields.io/badge/curated-13-8a2be2)](#-browse-by-system)
 [![Sources](https://img.shields.io/badge/sources-arXiv%20%7C%20OpenAlex-orange)](#-automation)
 
-**Last refreshed:** 2026-12-04 19:34 KST · **Owner:** [JAEHYEONG8121](https://github.com/JAEHYEONG8121)
+**Last refreshed:** 2026-12-05 11:48 KST · **Owner:** [JAEHYEONG8121](https://github.com/JAEHYEONG8121)
 
 </div>
 
